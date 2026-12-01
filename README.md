@@ -61,6 +61,12 @@ GitHub Game Off 2026（テーマ：SHIFT）参加作品です。
 
 `index.html` をブラウザで開くだけで遊べます。ゲーム本体は単一のHTMLファイルで、ゲームプレイに外部ファイルや通信は不要です。タブのアイコン表示には同じフォルダの `favicon.svg` を使用します。効果音とBGMは Web Audio でその場で合成しています（音が出るのは、画面を一度タップ／クリックしてからです）。
 
+## AI利用について
+
+本作はAI支援を使って制作しました。企画の検討、実装、テスト、効果音とBGMの合成コード、説明文の下書きにAIを活用し、内容の決定と最終確認は制作者が行っています。ゲーム内のグラフィックはコードで描画し、音は Web Audio で合成しています。
+
+AI disclosure: This game was developed with AI assistance. AI was used for brainstorming, implementation, testing, the code that synthesizes the sound effects and BGM, and drafting the description text. All creative decisions and final checks were made by the author. In-game graphics are drawn in code, and audio is synthesized with Web Audio.
+
 ## ライセンス
 
 MIT License（[LICENSE](LICENSE) 参照）。
