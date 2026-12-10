@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d2436"/><stop offset="1" stop-color="#1a4a5e"/></linearGradient><linearGradient id="terr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8a99"/><stop offset="1" stop-color="#5d6b7a"/></linearGradient><linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9a75a"/><stop offset="1" stop-color="#b57f35"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<g fill="#f2c86d" opacity="0.07"><circle cx="90" cy="70" r="120"/><circle cx="90" cy="70" r="52" fill="#0d2436"/></g>
+<rect x="622" y="54" width="548" height="548" rx="18" fill="rgba(8,22,34,0.55)"/>
+<rect x="640" y="72" width="68" height="68" rx="8" fill="url(#terr)"/>
+<rect x="714" y="72" width="68" height="68" rx="8" fill="url(#terr)"/>
+<rect x="788" y="72" width="68" height="68" rx="8" fill="url(#terr)"/>
+<rect x="862" y="72" width="68" height="68" rx="8" fill="url(#terr)"/>
+<rect x="936" y="72" width="68" height="68" rx="8" fill="url(#terr)"/>
+<rect x="1010" y="72" width="68" height="68" rx="8" fill="url(#terr)"/>
+<rect x="1084" y="72" width="68" height="68" rx="8" fill="url(#terr)"/>
+<rect x="640" y="146" width="68" height="68" rx="8" fill="url(#terr)"/>
+<rect x="714" y="146" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<circle cx="748.0" cy="180.0" r="24.48" fill="#35c4e8"/><circle cx="756.0" cy="176.0" r="4.5" fill="#12303f"/>
+<rect x="788" y="146" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="862" y="146" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="936" y="146" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="1010" y="146" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="1084" y="146" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="640" y="220" width="68" height="68" rx="8" fill="url(#terr)"/>
+<rect x="714" y="220" width="68" height="68" rx="8" fill="url(#wood)"/>
+<rect x="788" y="220" width="68" height="68" rx="8" fill="url(#wood)"/>
+<rect x="862" y="220" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="936" y="220" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="1010" y="220" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="1084" y="220" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="640" y="294" width="68" height="68" rx="8" fill="url(#terr)"/>
+<rect x="714" y="294" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="788" y="294" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="862" y="294" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="936" y="294" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="1010" y="294" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="1084" y="294" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="640" y="368" width="68" height="68" rx="8" fill="url(#terr)"/>
+<rect x="714" y="368" width="68" height="68" rx="8" fill="url(#wood)"/>
+<rect x="788" y="368" width="68" height="68" rx="8" fill="url(#wood)"/>
+<rect x="862" y="368" width="68" height="68" rx="8" fill="url(#wood)"/>
+<rect x="936" y="368" width="68" height="68" rx="8" fill="url(#wood)"/>
+<rect x="1010" y="368" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="1084" y="368" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="640" y="442" width="68" height="68" rx="8" fill="url(#terr)"/>
+<rect x="714" y="442" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<circle cx="748.0" cy="476.0" r="23.12" fill="rgba(255,255,255,0.18)" stroke="rgba(255,255,255,0.75)" stroke-width="3" stroke-dasharray="7 6"/>
+<rect x="788" y="442" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="862" y="442" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="936" y="442" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="1010" y="442" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="1084" y="442" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<path d="M1107.12 456.96 v38.080000000000005 M1107.12 456.96 l27.200000000000003 8.84 l-27.200000000000003 8.84" stroke="#ffd94d" stroke-width="5" fill="#ffd94d" stroke-linejoin="round"/>
+<rect x="640" y="516" width="68" height="68" rx="8" fill="url(#terr)"/>
+<rect x="714" y="516" width="68" height="68" rx="8" fill="url(#terr)"/>
+<rect x="788" y="516" width="68" height="68" rx="8" fill="url(#terr)"/>
+<rect x="862" y="516" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="936" y="516" width="68" height="68" rx="8" fill="rgba(8,22,34,0.55)"/>
+<rect x="1010" y="516" width="68" height="68" rx="8" fill="url(#terr)"/>
+<rect x="1084" y="516" width="68" height="68" rx="8" fill="url(#terr)"/>
+<text x="72" y="238" font-family="Noto Sans CJK JP, sans-serif" font-size="72" font-weight="bold" fill="#f2c86d" letter-spacing="6">時計島のシフト</text>
+<text x="74" y="316" font-family="Noto Sans CJK JP, sans-serif" font-size="34" fill="#eef6f3">世界を90度回して、ゴールの旗へ。</text>
+<text x="74" y="376" font-family="Noto Sans CJK JP, sans-serif" font-size="27" fill="#b9cdd6">ブロックを積んで足場を作る 7×7 パズル</text>
+<text x="74" y="452" font-family="Noto Sans CJK JP, sans-serif" font-size="24" fill="#8fb4c4">全12面 ／ GitHub Game Off 2026 参加作品</text>
+</svg>
